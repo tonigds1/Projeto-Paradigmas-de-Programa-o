@@ -13,4 +13,4 @@ Recomenda-se rodar o interpretador utilizando o GHCi. Certifique-se de que possu
 Para carregar o projeto em seu terminal, execute:
 
 ```bash
-ghci --package silently --package containers --package HUnit interpretador-25-04-26.hs
+ghci -package silently -package containers -package HUnit interpretador-21-09-26-2.hs
